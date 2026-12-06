@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms sphincs_gate_reentrancy_blocked
+#print axioms sphincs_gate_underpaid_rejected
+#print axioms sphincs_gate_zero_owner_rejected
+#print axioms sphincs_gate_mint_preserves_cap
+#print axioms sphincs_gate_mint_conserves_supply_diff
+end LeanVerify
